@@ -1,5 +1,7 @@
 Welcome to the wiki for my automated unpacking script, which really needs a better name.
-I developed the script while I was developing my reverse engineering skills and, being a fan of automation, set out to see if I could automate some useful malware analysis processes.
+I developed the script while I was developing my reverse engineering skills (and had more time on my hands) and, being a fan of automation, set out to see if I could automate some useful malware analysis processes.
+
+More detection and extraction functionality has been added as I've thought about it, or come across a requirement for it.
 
 Prerequisites
 -------------
@@ -15,5 +17,4 @@ There isn't an installer yet. I was thinking it might be nice to make an install
 
 Running
 -------
-
 python <path>\unpack.py <exefile>
