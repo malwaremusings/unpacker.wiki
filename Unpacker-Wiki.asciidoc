@@ -1,6 +1,3 @@
-Unpacker
-========
-
 Welcome to the wiki for my automated unpacking script, which really needs a better name.
 I developed the script while I was developing my reverse engineering skills and, being a fan of automation, set out to see if I could automate some useful malware analysis processes.
 
